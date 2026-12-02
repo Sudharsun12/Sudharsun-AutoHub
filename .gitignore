@@ -8,22 +8,32 @@ pnpm-debug.log*
 lerna-debug.log*
 
 # dependencies
-/node_modules
+node_modules/
+frontend/node_modules/
 /.pnp
 .pnp.js
 
 # production
 /dist
+frontend/dist/
 /build
 /out
 /dist-ssr
 
 # Vite cache
+.vite/
 /node_modules/.vite
+frontend/node_modules/.vite
 
 # local env files
 .env
 .env.*
+server/.env
+backend/.env
+backend/.venv/
+backend/__pycache__/
+!server/.env.example
+!backend/.env.example
 .local
 .local.*
 *.local

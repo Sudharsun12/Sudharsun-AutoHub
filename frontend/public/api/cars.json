@@ -1,0 +1,1588 @@
+[
+  {
+    "id": "car-1",
+    "name": "Toyota Fortuner Legender 4x2",
+    "brand": "Toyota",
+    "model": "Fortuner Legender 4x2",
+    "bodyType": "SUV",
+    "fuel": "Diesel",
+    "transmission": "Automatic",
+    "year": 2023,
+    "priceLakhs": 42.5,
+    "priceDisplay": "₹ 42.50 Lakhs",
+    "kmDriven": 18500,
+    "engine": "2755 cc Turbo Diesel",
+    "power": "201 bhp @ 3000 rpm",
+    "torque": "500 Nm @ 1600 rpm",
+    "mileage": "14.2 km/l",
+    "seats": 7,
+    "ownership": "1st Owner",
+    "city": "Chennai",
+    "color": "Pearl White Dual-Tone",
+    "sellerName": "AutoHub Verified",
+    "sellerPhone": "+91 9080454067",
+    "sellerType": "Certified Dealer",
+    "isUserListing": false,
+    "description": "Immaculate condition Toyota Fortuner Legender with full authorized Toyota service history, zero-depreciation insurance, and dual-tone leatherette interiors.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Toyota_Fortuner_India.jpg/1280px-Toyota_Fortuner_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "gallery": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Toyota_Fortuner_India.jpg/1280px-Toyota_Fortuner_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Exterior Front Quarter"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/TOYOTA_FORTUNER_%28AN150%2CAN160%29_China.jpg/1280px-TOYOTA_FORTUNER_%28AN150%2CAN160%29_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Exterior Side Profile"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Toyota_Fortuner%2C_Cape_Town_%28P1060077%29.jpg/1280px-Toyota_Fortuner%2C_Cape_Town_%28P1060077%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Exterior Rear Angle"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/2021_Toyota_Fortuner_2.4_VRZ_GR_Sport_4x2_GUN165R_interior_%2820211117%29.jpg/1280px-2021_Toyota_Fortuner_2.4_VRZ_GR_Sport_4x2_GUN165R_interior_%2820211117%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Interior Dashboard & Cockpit"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Toyota_Fortuner_LTD_4x2_interior_20221019.jpg/1280px-Toyota_Fortuner_LTD_4x2_interior_20221019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Interior Cabin & Steering"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Toyota_Fortuner_GUN165_2.4_G_4x2_MT_-_interior_view.jpg/1280px-Toyota_Fortuner_GUN165_2.4_G_4x2_MT_-_interior_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Interior Center Console"
+      }
+    ],
+    "features": [
+      "Ventilated Front Seats",
+      "Wireless Charger",
+      "7 Airbags",
+      "Kick-Sensor Tailgate",
+      "JBL 11-Speaker Audio",
+      "Cruise Control"
+    ]
+  },
+  {
+    "id": "car-2",
+    "name": "Mahindra Scorpio-N Z8L",
+    "brand": "Mahindra",
+    "model": "Scorpio-N Z8L",
+    "bodyType": "SUV",
+    "fuel": "Diesel",
+    "transmission": "Manual",
+    "year": 2023,
+    "priceLakhs": 21.4,
+    "priceDisplay": "₹ 21.40 Lakhs",
+    "kmDriven": 22000,
+    "engine": "2198 cc mHawk Diesel",
+    "power": "172 bhp @ 3500 rpm",
+    "torque": "370 Nm @ 1500 rpm",
+    "mileage": "15.4 km/l",
+    "seats": 7,
+    "ownership": "1st Owner",
+    "city": "Trichy",
+    "color": "Napoli Black",
+    "sellerName": "Karthik R",
+    "sellerPhone": "+91 9842156789",
+    "sellerType": "Verified Owner",
+    "isUserListing": false,
+    "description": "Single-owner Mahindra Scorpio-N Z8L 6-speed manual with complete Mahindra service record, Sony 3D sound, and extended warranty.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/2024_Mahindra_Scorpio_Z8L_front.jpg/1280px-2024_Mahindra_Scorpio_Z8L_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "gallery": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/2024_Mahindra_Scorpio_Z8L_front.jpg/1280px-2024_Mahindra_Scorpio_Z8L_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Scorpio-N Z8L Front View"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/2024_Mahindra_Scorpio_Z8L_rear.jpg/1280px-2024_Mahindra_Scorpio_Z8L_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Scorpio-N Z8L Rear View"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Mahindra_Scorpio.jpg/1280px-Mahindra_Scorpio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Exterior Road Stance"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Mahindra_Scorpio_%28124712558%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "caption": "Side Profile"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Toyota_Fortuner_interior.jpg/1280px-Toyota_Fortuner_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "7-Seater SUV Interior"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Toyota_Fortuner_GUN165_2.4_G_4x2_MT_-_interior_view.jpg/1280px-Toyota_Fortuner_GUN165_2.4_G_4x2_MT_-_interior_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Manual Gearbox & Cabin"
+      }
+    ],
+    "features": [
+      "Electric Sunroof",
+      "Sony 12-Speaker 3D Sound",
+      "Dual-Zone Climate",
+      "6 Airbags",
+      "AdrenoX Connect",
+      "Front & Rear Cameras"
+    ]
+  },
+  {
+    "id": "car-3",
+    "name": "Kia Seltos X-Line Turbo",
+    "brand": "Kia",
+    "model": "Seltos X-Line Turbo",
+    "bodyType": "SUV",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "year": 2023,
+    "priceLakhs": 19.25,
+    "priceDisplay": "₹ 19.25 Lakhs",
+    "kmDriven": 14200,
+    "engine": "1482 cc T-GDi Petrol",
+    "power": "158 bhp @ 5500 rpm",
+    "torque": "253 Nm @ 1500 rpm",
+    "mileage": "17.9 km/l",
+    "seats": 5,
+    "ownership": "1st Owner",
+    "city": "Bengaluru",
+    "color": "Matte Graphite",
+    "sellerName": "AutoHub Verified",
+    "sellerPhone": "+91 9080454067",
+    "sellerType": "Certified Dealer",
+    "isUserListing": false,
+    "description": "Top-spec Kia Seltos X-Line Turbo DCT with Level-2 ADAS, panoramic sunroof, and factory warranty valid till 2026.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Kia_Seltos_IMG_9147.jpg/1280px-Kia_Seltos_IMG_9147.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "gallery": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Kia_Seltos_IMG_9147.jpg/1280px-Kia_Seltos_IMG_9147.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Kia Seltos Front Quarter"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Kia_Seltos_IMG_9152.jpg/1280px-Kia_Seltos_IMG_9152.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Kia Seltos Rear Angle"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Kia_Seltos_IMG_9477.jpg/1280px-Kia_Seltos_IMG_9477.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Side Profile"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/2020_Kia_Seltos_SX_-_Interior_1.jpg/1280px-2020_Kia_Seltos_SX_-_Interior_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Interior Dashboard & Infotainment"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/2020_Kia_Seltos_SX_-_Interior_2.jpg/1280px-2020_Kia_Seltos_SX_-_Interior_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Interior Center Console"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/2020_KIA_SELTOS_INTERIOR_IN_BRUNEI.jpg/1280px-2020_KIA_SELTOS_INTERIOR_IN_BRUNEI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Cabin & Steering View"
+      }
+    ],
+    "features": [
+      "Level-2 ADAS",
+      "Panoramic Sunroof",
+      "360° Camera",
+      "Bose 8-Speaker Audio",
+      "Heads-Up Display",
+      "7-Speed DCT"
+    ]
+  },
+  {
+    "id": "car-4",
+    "name": "Range Rover Velar R-Dynamic",
+    "brand": "Land Rover",
+    "model": "Range Rover Velar R-Dynamic",
+    "bodyType": "SUV",
+    "fuel": "Diesel",
+    "transmission": "Automatic",
+    "year": 2021,
+    "priceLakhs": 62,
+    "priceDisplay": "₹ 62.00 Lakhs",
+    "kmDriven": 31000,
+    "engine": "1997 cc Ingenium Diesel",
+    "power": "201 bhp @ 3750 rpm",
+    "torque": "430 Nm @ 1750 rpm",
+    "mileage": "15.8 km/l",
+    "seats": 5,
+    "ownership": "1st Owner",
+    "city": "Coimbatore",
+    "color": "Santorini Black",
+    "sellerName": "AutoHub Luxury",
+    "sellerPhone": "+91 9080454067",
+    "sellerType": "Certified Dealer",
+    "isUserListing": false,
+    "description": "Chauffeur-maintained Range Rover Velar R-Dynamic HSE with Meridian 3D surround sound, air suspension, and brand-new Pirelli tyres.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Land_Rover_Range_Rover_Velar_%28Facelift%29_1X7A5814.jpg/1280px-Land_Rover_Range_Rover_Velar_%28Facelift%29_1X7A5814.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "gallery": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Land_Rover_Range_Rover_Velar_%28Facelift%29_1X7A5814.jpg/1280px-Land_Rover_Range_Rover_Velar_%28Facelift%29_1X7A5814.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Velar Exterior Front"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Land_Rover_Range_Rover_Velar_%28Facelift%29_1X7A5817.jpg/1280px-Land_Rover_Range_Rover_Velar_%28Facelift%29_1X7A5817.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Velar Exterior Rear"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Range_Rover_Velar_P250_SE_IMG_8835.jpg/1280px-Range_Rover_Velar_P250_SE_IMG_8835.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Velar Side Profile"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Range_Rover_Velar_P250_SE_IMG_8831.jpg/1280px-Range_Rover_Velar_P250_SE_IMG_8831.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Velar Alloy & Rear Quarter"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Range_Rover_Velar%2C_IAA_2017%2C_Frankfurt_%281Y7A3085%29.jpg/1280px-Range_Rover_Velar%2C_IAA_2017%2C_Frankfurt_%281Y7A3085%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Showroom Front Angle"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Range_Rover_Velar_cut_model%2C_IAA_2017%2C_Frankfurt_%281Y7A3081%29.jpg/1280px-Range_Rover_Velar_cut_model%2C_IAA_2017%2C_Frankfurt_%281Y7A3081%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Interior & Chassis Architecture"
+      }
+    ],
+    "features": [
+      "Air Suspension",
+      "Meridian Surround Sound",
+      "Flush Door Handles",
+      "Panoramic Glass Roof",
+      "Terrain Response 2",
+      "AWD"
+    ]
+  },
+  {
+    "id": "car-5",
+    "name": "Toyota Innova Hycross ZX",
+    "brand": "Toyota",
+    "model": "Innova Hycross ZX",
+    "bodyType": "MPV",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "year": 2024,
+    "priceLakhs": 29.8,
+    "priceDisplay": "₹ 29.80 Lakhs",
+    "kmDriven": 9400,
+    "engine": "1987 cc TNGA Hybrid Petrol",
+    "power": "184 bhp Combined",
+    "torque": "206 Nm",
+    "mileage": "23.2 km/l",
+    "seats": 7,
+    "ownership": "1st Owner",
+    "city": "Chennai",
+    "color": "Platinum White Pearl",
+    "sellerName": "Suresh M",
+    "sellerPhone": "+91 9840123456",
+    "sellerType": "Verified Owner",
+    "isUserListing": false,
+    "description": "Like-new Toyota Innova Hycross ZX Hybrid with powered Ottoman lounge seats and extraordinary 23 km/l city fuel economy.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Toyota_Zenix_2.0_Q_HEV_2023.jpg/1280px-Toyota_Zenix_2.0_Q_HEV_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "gallery": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Toyota_Zenix_2.0_Q_HEV_2023.jpg/1280px-Toyota_Zenix_2.0_Q_HEV_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Innova Hycross Front View"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Toyota_Zenix_MAGH10_2.0_Q_HEV_Platinum_White_Pearl_Mica_03.jpg/1280px-Toyota_Zenix_MAGH10_2.0_Q_HEV_Platinum_White_Pearl_Mica_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Rear Three-Quarter View"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Toyota_Zenix_2.0_V_Silver_Metallic.jpg/1280px-Toyota_Zenix_2.0_V_Silver_Metallic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Side Profile"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/2023_Toyota_Zenix_2.0_v.jpg/1280px-2023_Toyota_Zenix_2.0_v.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Exterior Styling"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Toyota_Zenix_2.0_V_2023_%2819%29.jpg/1280px-Toyota_Zenix_2.0_V_2023_%2819%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Interior Cabin & Dashboard"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Toyota_Zenix_2.0_Q_HEV_Hybrid_2026.jpg/1280px-Toyota_Zenix_2.0_Q_HEV_Hybrid_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Hybrid Badging & Trim"
+      }
+    ],
+    "features": [
+      "Ottoman Captain Seats",
+      "Panoramic Sunroof",
+      "Toyota Safety Sense ADAS",
+      "e-CVT Automatic",
+      "JBL 9-Speaker",
+      "Powered Tailgate"
+    ]
+  },
+  {
+    "id": "car-6",
+    "name": "Toyota Innova Crysta 2.4 ZX",
+    "brand": "Toyota",
+    "model": "Innova Crysta 2.4 ZX",
+    "bodyType": "MPV",
+    "fuel": "Diesel",
+    "transmission": "Manual",
+    "year": 2022,
+    "priceLakhs": 18.9,
+    "priceDisplay": "₹ 18.90 Lakhs",
+    "kmDriven": 38500,
+    "engine": "2393 cc GD Diesel",
+    "power": "148 bhp @ 3400 rpm",
+    "torque": "343 Nm @ 1400 rpm",
+    "mileage": "15.1 km/l",
+    "seats": 7,
+    "ownership": "1st Owner",
+    "city": "Madurai",
+    "color": "Silver Metallic",
+    "sellerName": "AutoHub Verified",
+    "sellerPhone": "+91 9080454067",
+    "sellerType": "Certified Dealer",
+    "isUserListing": false,
+    "description": "Bulletproof Toyota Innova Crysta Diesel with full authorized Toyota dealership maintenance records and captain seats.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Toyota_Innova_Crysta_2.4_Z_front_right.jpg/1280px-Toyota_Innova_Crysta_2.4_Z_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "gallery": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Toyota_Innova_Crysta_2.4_Z_front_right.jpg/1280px-Toyota_Innova_Crysta_2.4_Z_front_right.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Innova Crysta Front Right"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Toyota_Innova_Crysta_2.4_Z_side.jpg/1280px-Toyota_Innova_Crysta_2.4_Z_side.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Innova Crysta Side Profile"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Toyota_Innova_Crysta_2.4_Z_rear_left.jpg/1280px-Toyota_Innova_Crysta_2.4_Z_rear_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Innova Crysta Rear Left"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/2019_Toyota_Fortuner_2.4_VRZ_TRD_Sportivo_4x2_GUN165R_interior_%2820190722%29.jpg/1280px-2019_Toyota_Fortuner_2.4_VRZ_TRD_Sportivo_4x2_GUN165R_interior_%2820190722%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Toyota Cockpit & Steering"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Toyota_Fortuner_LTD_4x2_interior_20221019.jpg/1280px-Toyota_Fortuner_LTD_4x2_interior_20221019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Dashboard & Infotainment"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Toyota_Fortuner_GUN165_2.4_G_4x2_MT_-_interior_view.jpg/1280px-Toyota_Fortuner_GUN165_2.4_G_4x2_MT_-_interior_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Manual Transmission Console"
+      }
+    ],
+    "features": [
+      "Captain Seats",
+      "Rear AC Vents",
+      "Apple CarPlay & Android Auto",
+      "Eco & Power Modes",
+      "ABS with EBD",
+      "Hill Start Assist"
+    ]
+  },
+  {
+    "id": "car-7",
+    "name": "Kia Carens Luxury Plus",
+    "brand": "Kia",
+    "model": "Carens Luxury Plus",
+    "bodyType": "MPV",
+    "fuel": "Diesel",
+    "transmission": "Automatic",
+    "year": 2023,
+    "priceLakhs": 16.75,
+    "priceDisplay": "₹ 16.75 Lakhs",
+    "kmDriven": 19200,
+    "engine": "1493 cc CRDi VGT",
+    "power": "114 bhp @ 4000 rpm",
+    "torque": "250 Nm @ 1500 rpm",
+    "mileage": "18.4 km/l",
+    "seats": 6,
+    "ownership": "1st Owner",
+    "city": "Trichy",
+    "color": "Imperial Blue",
+    "sellerName": "Priya Nair",
+    "sellerPhone": "+91 9789012345",
+    "sellerType": "Verified Owner",
+    "isUserListing": false,
+    "description": "Spacious 6-seater Kia Carens family MPV with torque-converter automatic, ventilated seats, and spotless interiors.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Kia_Carens_2024_Model.jpg/1280px-Kia_Carens_2024_Model.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "gallery": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Kia_Carens_2024_Model.jpg/1280px-Kia_Carens_2024_Model.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Kia Carens Front View"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Kia_Carens_2024_Model_2.jpg/1280px-Kia_Carens_2024_Model_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Kia Carens Side Profile"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Kia_Carens_2024_Model_3.jpg/1280px-Kia_Carens_2024_Model_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Kia Carens Rear View"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/KIA_CARENS_%28RP%29_China.jpg/1280px-KIA_CARENS_%28RP%29_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Exterior Angle"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/2020_Kia_Seltos_SX_-_Interior_1.jpg/1280px-2020_Kia_Seltos_SX_-_Interior_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Kia Digital Cockpit"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/2020_Kia_Seltos_SX_-_Interior_2.jpg/1280px-2020_Kia_Seltos_SX_-_Interior_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Center Infotainment Console"
+      }
+    ],
+    "features": [
+      "6 Airbags Standard",
+      "SkyLight Sunroof",
+      "Ventilated Front Seats",
+      "One-Touch Electric Tumble",
+      "Air Purifier",
+      "Ambient Lighting"
+    ]
+  },
+  {
+    "id": "car-8",
+    "name": "Maruti Suzuki Ertiga ZXi+",
+    "brand": "Maruti Suzuki",
+    "model": "Ertiga ZXi+",
+    "bodyType": "MPV",
+    "fuel": "Petrol",
+    "transmission": "Manual",
+    "year": 2022,
+    "priceLakhs": 10.4,
+    "priceDisplay": "₹ 10.40 Lakhs",
+    "kmDriven": 27400,
+    "engine": "1462 cc K15C Smart Hybrid",
+    "power": "102 bhp @ 6000 rpm",
+    "torque": "137 Nm @ 4400 rpm",
+    "mileage": "20.5 km/l",
+    "seats": 7,
+    "ownership": "1st Owner",
+    "city": "Salem",
+    "color": "Splendid Silver",
+    "sellerName": "AutoHub Verified",
+    "sellerPhone": "+91 9080454067",
+    "sellerType": "Certified Dealer",
+    "isUserListing": false,
+    "description": "Budget-friendly 7-seater Maruti Suzuki Ertiga ZXi+ with Smart Hybrid efficiency and certified 160-point inspection report.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Maruti_Suzuki_Ertiga%281%29.jpg/1280px-Maruti_Suzuki_Ertiga%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "gallery": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Maruti_Suzuki_Ertiga%281%29.jpg/1280px-Maruti_Suzuki_Ertiga%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Ertiga Front Quarter"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Maruti_Suzuki_Ertiga%282%29.jpg/1280px-Maruti_Suzuki_Ertiga%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Ertiga Side View"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Maruti_Suzuki_Ertiga%283%29.jpg/1280px-Maruti_Suzuki_Ertiga%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Ertiga Rear View"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Moscow%2C_Suzuki_Ertiga%2C_June_2025_02_%282%29.jpg/1280px-Moscow%2C_Suzuki_Ertiga%2C_June_2025_02_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Exterior Facelift Grille"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Moscow%2C_Suzuki_Ertiga%2C_June_2025_04.jpg/1280px-Moscow%2C_Suzuki_Ertiga%2C_June_2025_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Rear Tail-Light Styling"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/2020_Suzuki_Swift_facelift_Interior.jpg/1280px-2020_Suzuki_Swift_facelift_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Suzuki SmartPlay Interior"
+      }
+    ],
+    "features": [
+      "SmartPlay Pro Touchscreen",
+      "Cruise Control",
+      "Auto Climate Control",
+      "Roof-Mounted Rear AC",
+      "4 Airbags",
+      "Keyless Push Start"
+    ]
+  },
+  {
+    "id": "car-9",
+    "name": "Hyundai Verna SX(O) Turbo",
+    "brand": "Hyundai",
+    "model": "Verna SX(O) Turbo",
+    "bodyType": "Sedan",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "year": 2023,
+    "priceLakhs": 15.8,
+    "priceDisplay": "₹ 15.80 Lakhs",
+    "kmDriven": 12600,
+    "engine": "1482 cc Turbo GDi Petrol",
+    "power": "158 bhp @ 5500 rpm",
+    "torque": "253 Nm @ 1500 rpm",
+    "mileage": "20.6 km/l",
+    "seats": 5,
+    "ownership": "1st Owner",
+    "city": "Chennai",
+    "color": "Tellurian Brown",
+    "sellerName": "AutoHub Verified",
+    "sellerPhone": "+91 9080454067",
+    "sellerType": "Certified Dealer",
+    "isUserListing": false,
+    "description": "Fastest sedan in its segment with 7-speed DCT, paddle shifters, ventilated/heated seats, and Horizon LED light bar.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Hyundai_Accent_Design_2024_%2853443284447%29.jpg/1280px-Hyundai_Accent_Design_2024_%2853443284447%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "gallery": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Hyundai_Accent_Design_2024_%2853443284447%29.jpg/1280px-Hyundai_Accent_Design_2024_%2853443284447%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Hyundai Verna Front Horizon LED"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Hyundai_Accent_1.5_Plus_2024.jpg/1280px-Hyundai_Accent_1.5_Plus_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Hyundai Verna Side & Fastback Profile"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/HYUNDAI_VERNA_%28HYUNDAI_ACCENT%29_%28RB%2CRC%29_China.jpg/1280px-HYUNDAI_VERNA_%28HYUNDAI_ACCENT%29_%28RB%2CRC%29_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Sedan Front Quarter"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/HYUNDAI_VERNA_%28HYUNDAI_ACCENT%29_%28RB%2CRC%29_China_%282%29.jpg/1280px-HYUNDAI_VERNA_%28HYUNDAI_ACCENT%29_%28RB%2CRC%29_China_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Sedan Rear Quarter"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/2020_Hyundai_i20_1.5_Asta_%28O%29_Diesel_%28India%29_interior.png/1280px-2020_Hyundai_i20_1.5_Asta_%28O%29_Diesel_%28India%29_interior.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Hyundai Digital Cockpit & Steering"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/2018_Hyundai_i20_facelift_Interior.jpg/1280px-2018_Hyundai_i20_facelift_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Cabin & Infotainment Console"
+      }
+    ],
+    "features": [
+      "ADAS Level 2",
+      "Heated & Ventilated Seats",
+      "Dual 10.25-inch Displays",
+      "Bose 8-Speaker Audio",
+      "Electric Sunroof",
+      "5-Star Global NCAP"
+    ]
+  },
+  {
+    "id": "car-10",
+    "name": "Volkswagen Virtus GT Plus",
+    "brand": "Volkswagen",
+    "model": "Virtus GT Plus",
+    "bodyType": "Sedan",
+    "fuel": "Petrol",
+    "transmission": "Manual",
+    "year": 2023,
+    "priceLakhs": 16.2,
+    "priceDisplay": "₹ 16.20 Lakhs",
+    "kmDriven": 15800,
+    "engine": "1498 cc TSI EVO Petrol",
+    "power": "148 bhp @ 5000 rpm",
+    "torque": "250 Nm @ 1600 rpm",
+    "mileage": "19.4 km/l",
+    "seats": 5,
+    "ownership": "1st Owner",
+    "city": "Coimbatore",
+    "color": "Wild Cherry Red",
+    "sellerName": "Arjun V",
+    "sellerPhone": "+91 9894011223",
+    "sellerType": "Verified Owner",
+    "isUserListing": false,
+    "description": "Enthusiast-spec Volkswagen Virtus GT Plus 6-speed manual with active cylinder deactivation and 5-star German build quality.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/2023_Volkswagen_Virtus_Topline_front_20230520.jpg/1280px-2023_Volkswagen_Virtus_Topline_front_20230520.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "gallery": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/2023_Volkswagen_Virtus_Topline_front_20230520.jpg/1280px-2023_Volkswagen_Virtus_Topline_front_20230520.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Virtus Front View"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/2023_Volkswagen_Virtus_Topline_rear_20230520.jpg/1280px-2023_Volkswagen_Virtus_Topline_rear_20230520.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Virtus Rear View"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/2024_Volkswagen_Virtus_1.6_MSi_Trendline_%28facelift%29.jpg/1280px-2024_Volkswagen_Virtus_1.6_MSi_Trendline_%28facelift%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Virtus Side Quarter"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Volkswagen_Virtus_Trendline_2023_%2854196184648%29.jpg/1280px-Volkswagen_Virtus_Trendline_2023_%2854196184648%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Virtus Alloy & Stance"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Volkswagen_Polo_TSI_Highline_%28ABA-AWCHZ%29_interior.jpg/1280px-Volkswagen_Polo_TSI_Highline_%28ABA-AWCHZ%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "VW Cockpit & Flat-Bottom Steering"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Volkswagen_Polo_V_interior.jpg/1280px-Volkswagen_Polo_V_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Dashboard & Gear Console"
+      }
+    ],
+    "features": [
+      "6-Speed Manual",
+      "Active Cylinder Tech",
+      "5-Star GNCAP Safety",
+      "Ventilated Leather Seats",
+      "Digital Cockpit",
+      "Red Brake Calipers"
+    ]
+  },
+  {
+    "id": "car-11",
+    "name": "Skoda Slavia 1.5 TSI Style",
+    "brand": "Skoda",
+    "model": "Slavia 1.5 TSI Style",
+    "bodyType": "Sedan",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "year": 2022,
+    "priceLakhs": 13.6,
+    "priceDisplay": "₹ 13.60 Lakhs",
+    "kmDriven": 24100,
+    "engine": "1498 cc TSI Petrol",
+    "power": "148 bhp @ 5000 rpm",
+    "torque": "250 Nm @ 1600 rpm",
+    "mileage": "18.7 km/l",
+    "seats": 5,
+    "ownership": "1st Owner",
+    "city": "Trichy",
+    "color": "Crystal Blue",
+    "sellerName": "AutoHub Verified",
+    "sellerPhone": "+91 9080454067",
+    "sellerType": "Certified Dealer",
+    "isUserListing": false,
+    "description": "Well-maintained Skoda Slavia Style DSG with 179mm ground clearance, 521L boot space, and 4-year Skoda Maintenance Package.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/2021_%C5%A0koda_Slavia_1.5_TSI_Style_%28India%29_front_view.png/1280px-2021_%C5%A0koda_Slavia_1.5_TSI_Style_%28India%29_front_view.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "gallery": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/2021_%C5%A0koda_Slavia_1.5_TSI_Style_%28India%29_front_view.png/1280px-2021_%C5%A0koda_Slavia_1.5_TSI_Style_%28India%29_front_view.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Skoda Slavia Front View"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Skoda_Slavia_Side_view.jpg/1280px-Skoda_Slavia_Side_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Skoda Slavia Side Profile"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/2023_Volkswagen_Virtus_Topline_front_20230520.jpg/1280px-2023_Volkswagen_Virtus_Topline_front_20230520.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "MQB-A0-IN Platform Stance"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Volkswagen_Polo_TSI_Highline_%28ABA-AWCHZ%29_interior.jpg/1280px-Volkswagen_Polo_TSI_Highline_%28ABA-AWCHZ%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Driver Cockpit & Steering"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Volkswagen_Polo_-_Interior.jpg/1280px-Volkswagen_Polo_-_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Interior Cabin View"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/2021_Volkswagen_Polo_Mk5_brown_interior_view_in_Brunei.jpg/1280px-2021_Volkswagen_Polo_Mk5_brown_interior_view_in_Brunei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Passenger Cabin & Trim"
+      }
+    ],
+    "features": [
+      "7-Speed DSG Automatic",
+      "179mm Ground Clearance",
+      "Subwoofer Audio",
+      "Electric Sunroof",
+      "6 Airbags",
+      "521L Boot Space"
+    ]
+  },
+  {
+    "id": "car-12",
+    "name": "BMW 320d M Sport (G20)",
+    "brand": "BMW",
+    "model": "320d M Sport",
+    "bodyType": "Sedan",
+    "fuel": "Diesel",
+    "transmission": "Automatic",
+    "year": 2022,
+    "priceLakhs": 44.5,
+    "priceDisplay": "₹ 44.50 Lakhs",
+    "kmDriven": 21000,
+    "engine": "1995 cc TwinPower Turbo Diesel",
+    "power": "188 bhp @ 4000 rpm",
+    "torque": "400 Nm @ 1750 rpm",
+    "mileage": "20.3 km/l",
+    "seats": 5,
+    "ownership": "1st Owner",
+    "city": "Bengaluru",
+    "color": "Portimao Blue",
+    "sellerName": "AutoHub Luxury",
+    "sellerPhone": "+91 9080454067",
+    "sellerType": "Certified Dealer",
+    "isUserListing": false,
+    "description": "Iconic rear-wheel-drive BMW 320d M Sport with Cognac Sensatec leather interior, TwinPower diesel efficiency, and BMW BRI service pack.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/BMW_G20_%282022%29_1X7A6118.jpg/1280px-BMW_G20_%282022%29_1X7A6118.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "gallery": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/BMW_G20_%282022%29_1X7A6118.jpg/1280px-BMW_G20_%282022%29_1X7A6118.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "BMW 320d Front Quarter"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/BMW_G20_%282022%29_1X7A6120.jpg/1280px-BMW_G20_%282022%29_1X7A6120.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "BMW 320d Rear Angle"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/2024_BMW_G20_DSC_7350.jpg/1280px-2024_BMW_G20_DSC_7350.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "M Sport Side Profile"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/BMW_G20_LCI_Sensatec_Perforated_Cognac_%286%29.jpg/1280px-BMW_G20_LCI_Sensatec_Perforated_Cognac_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Cognac Leather Interior Cockpit"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/BMW_G20_LCI_Sensatec_Perforated_Cognac_%287%29.jpg/1280px-BMW_G20_LCI_Sensatec_Perforated_Cognac_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "BMW iDrive & Center Console"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/BMW_G20_LCI_Sensatec_Perforated_Cognac_%288%29.jpg/1280px-BMW_G20_LCI_Sensatec_Perforated_Cognac_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Rear Executive Seating"
+      }
+    ],
+    "features": [
+      "M Sport Aerodynamics",
+      "8-Speed Steptronic",
+      "Harman Kardon Audio",
+      "Gesture Control",
+      "Parking Assistant",
+      "Run-Flat Tyres"
+    ]
+  },
+  {
+    "id": "car-13",
+    "name": "Hyundai i20 N Line N8",
+    "brand": "Hyundai",
+    "model": "i20 N Line N8",
+    "bodyType": "Hatchback",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "year": 2023,
+    "priceLakhs": 10.65,
+    "priceDisplay": "₹ 10.65 Lakhs",
+    "kmDriven": 11300,
+    "engine": "998 cc Turbo GDi Petrol",
+    "power": "118 bhp @ 6000 rpm",
+    "torque": "172 Nm @ 1500 rpm",
+    "mileage": "20.2 km/l",
+    "seats": 5,
+    "ownership": "1st Owner",
+    "city": "Chennai",
+    "color": "Thunder Blue",
+    "sellerName": "Deepak S",
+    "sellerPhone": "+91 9841223344",
+    "sellerType": "Verified Owner",
+    "isUserListing": false,
+    "description": "Hot-hatch Hyundai i20 N Line with tuned suspension, sporty dual exhaust, all-4 disc brakes, and 7-speed DCT automatic.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Hyundai_i20_%28BC3%29_Facelift_Auto_Zuerich_2023_1X7A0968.jpg/1280px-Hyundai_i20_%28BC3%29_Facelift_Auto_Zuerich_2023_1X7A0968.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "gallery": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Hyundai_i20_%28BC3%29_Facelift_Auto_Zuerich_2023_1X7A0968.jpg/1280px-Hyundai_i20_%28BC3%29_Facelift_Auto_Zuerich_2023_1X7A0968.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "i20 Front Quarter"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Hyundai_i20_%28BC3%29_1X7A6488.jpg/1280px-Hyundai_i20_%28BC3%29_1X7A6488.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "i20 Exterior Side"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Hyundai_i20_%28BC3%29_Facelift_IMG_8591.jpg/1280px-Hyundai_i20_%28BC3%29_Facelift_IMG_8591.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "i20 Rear Tail Lamps"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/2020_Hyundai_i20_1.5_Asta_%28O%29_Diesel_%28India%29_interior.png/1280px-2020_Hyundai_i20_1.5_Asta_%28O%29_Diesel_%28India%29_interior.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Indian-Spec i20 Interior Cockpit"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Hyundai_i20_N_Auto_Zuerich_2021_IMG_0598.jpg/1280px-Hyundai_i20_N_Auto_Zuerich_2021_IMG_0598.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "N Line Sport Seats & Wheel"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/2018_Hyundai_i20_facelift_Interior.jpg/1280px-2018_Hyundai_i20_facelift_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Dashboard & Infotainment"
+      }
+    ],
+    "features": [
+      "Sporty Dual Exhaust",
+      "Paddle Shifters",
+      "All 4 Disc Brakes",
+      "Bose 7-Speaker Audio",
+      "6 Airbags",
+      "Electric Sunroof"
+    ]
+  },
+  {
+    "id": "car-14",
+    "name": "Tata Altroz XZ+ Diesel",
+    "brand": "Tata",
+    "model": "Altroz XZ+ Diesel",
+    "bodyType": "Hatchback",
+    "fuel": "Diesel",
+    "transmission": "Manual",
+    "year": 2022,
+    "priceLakhs": 8.45,
+    "priceDisplay": "₹ 8.45 Lakhs",
+    "kmDriven": 29800,
+    "engine": "1497 cc Revotorq Diesel",
+    "power": "89 bhp @ 4000 rpm",
+    "torque": "200 Nm @ 1250 rpm",
+    "mileage": "23.6 km/l",
+    "seats": 5,
+    "ownership": "1st Owner",
+    "city": "Trichy",
+    "color": "High Street Gold",
+    "sellerName": "AutoHub Verified",
+    "sellerPhone": "+91 9080454067",
+    "sellerType": "Certified Dealer",
+    "isUserListing": false,
+    "description": "India's safest 5-star Global NCAP diesel hatchback with 90-degree opening doors, Harman audio, and effortless highway mileage.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Tata_Altroz_fronte.jpg/1280px-Tata_Altroz_fronte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "gallery": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Tata_Altroz_fronte.jpg/1280px-Tata_Altroz_fronte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Tata Altroz Front View"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Tata_Altroz_laterale_sinistra.jpg/1280px-Tata_Altroz_laterale_sinistra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Tata Altroz Side Profile"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Tata_Altroz_rear_20230617.jpg/1280px-Tata_Altroz_rear_20230617.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Tata Altroz Rear View"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Tata_Altroz%2C_GIMS_2019%2C_Le_Grand-Saconnex_%28GIMS0646%29.jpg/1280px-Tata_Altroz%2C_GIMS_2019%2C_Le_Grand-Saconnex_%28GIMS0646%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Altroz Show Display"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Tata_Motors_premium_5_seater_hatchback_Altroz%28Ank_Kumar%2C_Infosys_Limited%29.jpg/1280px-Tata_Motors_premium_5_seater_hatchback_Altroz%28Ank_Kumar%2C_Infosys_Limited%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Exterior Three-Quarter"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Tata_Altroz_Cinematic_Photos_%281%29.jpg/1280px-Tata_Altroz_Cinematic_Photos_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Altroz Styling Detail"
+      }
+    ],
+    "features": [
+      "5-Star Global NCAP",
+      "Harman 8-Speaker Audio",
+      "90° Opening Doors",
+      "Cruise Control",
+      "Auto Headlamps & Wipers",
+      "iRA Connected Car"
+    ]
+  },
+  {
+    "id": "car-15",
+    "name": "Maruti Suzuki Swift ZXi",
+    "brand": "Maruti Suzuki",
+    "model": "Swift ZXi",
+    "bodyType": "Hatchback",
+    "fuel": "Petrol",
+    "transmission": "Manual",
+    "year": 2021,
+    "priceLakhs": 6.35,
+    "priceDisplay": "₹ 6.35 Lakhs",
+    "kmDriven": 34200,
+    "engine": "1197 cc DualJet Petrol",
+    "power": "89 bhp @ 6000 rpm",
+    "torque": "113 Nm @ 4400 rpm",
+    "mileage": "22.4 km/l",
+    "seats": 5,
+    "ownership": "1st Owner",
+    "city": "Madurai",
+    "color": "Solid Fire Red",
+    "sellerName": "Ramesh K",
+    "sellerPhone": "+91 9443155667",
+    "sellerType": "Verified Owner",
+    "isUserListing": false,
+    "description": "Ideal city hatchback with peppy K-series DualJet engine, new battery, and fresh authorized Maruti service done.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/2020_Suzuki_Swift_Facelift_IMG_1880.jpg/1280px-2020_Suzuki_Swift_Facelift_IMG_1880.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "gallery": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/2020_Suzuki_Swift_Facelift_IMG_1880.jpg/1280px-2020_Suzuki_Swift_Facelift_IMG_1880.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Swift Front Quarter"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/2020_Suzuki_Swift_Facelift_IMG_1884.jpg/1280px-2020_Suzuki_Swift_Facelift_IMG_1884.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Swift Rear Quarter"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/2018_Suzuki_Swift_SZ5_Boosterjet_SHVS_1.0_Front.jpg/1280px-2018_Suzuki_Swift_SZ5_Boosterjet_SHVS_1.0_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Swift Front Grille"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/2020_Suzuki_Swift_facelift_Interior.jpg/1280px-2020_Suzuki_Swift_facelift_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Swift Interior Dashboard"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/2021_Suzuki_Swift_Hybrid_Interior.jpg/1280px-2021_Suzuki_Swift_Hybrid_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Steering & Instrument Cluster"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/2021_Suzuki_Swift_Sport_1.4_auto_yellow_interior_view_in_Brunei.jpg/1280px-2021_Suzuki_Swift_Sport_1.4_auto_yellow_interior_view_in_Brunei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Cabin & Seating View"
+      }
+    ],
+    "features": [
+      "Push Button Start",
+      "Auto Climate Control",
+      "SmartPlay Studio",
+      "Dual Airbags",
+      "Rear Parking Sensors",
+      "Alloy Wheels"
+    ]
+  },
+  {
+    "id": "car-16",
+    "name": "Volkswagen Polo GT TDI",
+    "brand": "Volkswagen",
+    "model": "Polo GT TDI",
+    "bodyType": "Hatchback",
+    "fuel": "Diesel",
+    "transmission": "Manual",
+    "year": 2020,
+    "priceLakhs": 7.9,
+    "priceDisplay": "₹ 7.90 Lakhs",
+    "kmDriven": 41500,
+    "engine": "1498 cc TDI Diesel",
+    "power": "108 bhp @ 4400 rpm",
+    "torque": "250 Nm @ 1500 rpm",
+    "mileage": "21.5 km/l",
+    "seats": 5,
+    "ownership": "2nd Owner",
+    "city": "Coimbatore",
+    "color": "Flash Red",
+    "sellerName": "AutoHub Verified",
+    "sellerPhone": "+91 9080454067",
+    "sellerType": "Certified Dealer",
+    "isUserListing": false,
+    "description": "Collector-grade Volkswagen Polo GT TDI with stock engine, crisp 5-speed gearbox, and Michelin Pilot Sport tyres.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Volkswagen_Polo_V_GTI_DSC_0616.jpg/1280px-Volkswagen_Polo_V_GTI_DSC_0616.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "gallery": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Volkswagen_Polo_V_GTI_DSC_0616.jpg/1280px-Volkswagen_Polo_V_GTI_DSC_0616.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Polo GT Front Quarter"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Volkswagen_Polo_V_Shishi_02_2022-05-25.jpg/1280px-Volkswagen_Polo_V_Shishi_02_2022-05-25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Polo Side Profile"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Volkswagen_Polo_V_Sanming_01_2022-07-01.jpg/1280px-Volkswagen_Polo_V_Sanming_01_2022-07-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Polo Rear View"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Volkswagen_Polo_V_interior.jpg/1280px-Volkswagen_Polo_V_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Polo Interior Dashboard"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Volkswagen_Polo_TSI_Highline_%28ABA-AWCHZ%29_interior.jpg/1280px-Volkswagen_Polo_TSI_Highline_%28ABA-AWCHZ%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Steering & Instrument Cluster"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Volkswagen_Polo_-_Interior.jpg/1280px-Volkswagen_Polo_-_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Cabin & Center Console"
+      }
+    ],
+    "features": [
+      "250 Nm Diesel Torque",
+      "Cruise Control",
+      "Climatronic AC",
+      "Rain Sensing Wipers",
+      "Cornering Lamps",
+      "ESP & Hill Hold"
+    ]
+  },
+  {
+    "id": "car-17",
+    "name": "Tata Nexon XZ+ Turbo",
+    "brand": "Tata",
+    "model": "Nexon XZ+ Turbo",
+    "bodyType": "SUV",
+    "fuel": "Petrol",
+    "transmission": "Manual",
+    "year": 2022,
+    "priceLakhs": 9.4,
+    "priceDisplay": "₹ 9.40 Lakhs",
+    "kmDriven": 26800,
+    "engine": "1199 cc Revotron Turbo Petrol",
+    "power": "118 bhp @ 5500 rpm",
+    "torque": "170 Nm @ 1750 rpm",
+    "mileage": "17.3 km/l",
+    "seats": 5,
+    "ownership": "1st Owner",
+    "city": "Trichy",
+    "color": "Royale Blue",
+    "sellerName": "AutoHub Verified",
+    "sellerPhone": "+91 9080454067",
+    "sellerType": "Certified Dealer",
+    "isUserListing": false,
+    "description": "Budget-friendly 5-star Global NCAP compact SUV with 209mm ground clearance, Harman infotainment, and full Tata service record.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/2023_Tata_Nexon_XZA%2B_front_view.jpg/1280px-2023_Tata_Nexon_XZA%2B_front_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "gallery": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/2023_Tata_Nexon_XZA%2B_front_view.jpg/1280px-2023_Tata_Nexon_XZA%2B_front_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Tata Nexon Front View"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/2023_Tata_Nexon_XZA%2B_rear_view.jpg/1280px-2023_Tata_Nexon_XZA%2B_rear_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Tata Nexon Rear View"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Tata_Nexon_Blue_Dual_Tone.jpg/1280px-Tata_Nexon_Blue_Dual_Tone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Dual-Tone Exterior"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Tata_Nexon_XM.jpg/1280px-Tata_Nexon_XM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Side Profile"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Tata_Nexon_2023_Rear_View_2.jpg/1280px-Tata_Nexon_2023_Rear_View_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Connected LED Tail Lamp"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/2020_Hyundai_i20_1.5_Asta_%28O%29_Diesel_%28India%29_interior.png/1280px-2020_Hyundai_i20_1.5_Asta_%28O%29_Diesel_%28India%29_interior.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Compact SUV Cockpit"
+      }
+    ],
+    "features": [
+      "5-Star Global NCAP",
+      "209mm Ground Clearance",
+      "Harman Touchscreen",
+      "Multi-Drive Modes",
+      "Cruise Control",
+      "Rear AC Vents"
+    ]
+  },
+  {
+    "id": "car-18",
+    "name": "Honda City VX i-VTEC",
+    "brand": "Honda",
+    "model": "City VX i-VTEC",
+    "bodyType": "Sedan",
+    "fuel": "Petrol",
+    "transmission": "Manual",
+    "year": 2021,
+    "priceLakhs": 9.8,
+    "priceDisplay": "₹ 9.80 Lakhs",
+    "kmDriven": 32400,
+    "engine": "1498 cc i-VTEC DOHC Petrol",
+    "power": "119 bhp @ 6600 rpm",
+    "torque": "145 Nm @ 4300 rpm",
+    "mileage": "17.8 km/l",
+    "seats": 5,
+    "ownership": "1st Owner",
+    "city": "Chennai",
+    "color": "Lunar Silver Metallic",
+    "sellerName": "Prakash N",
+    "sellerPhone": "+91 9840987654",
+    "sellerType": "Verified Owner",
+    "isUserListing": false,
+    "description": "Refined 5th-generation Honda City VX with electric sunroof, lane-watch camera, and legendary i-VTEC smoothness under ₹10 Lakhs.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/2021_Honda_City_1.5_GN2_%2820211117%29.jpg/1280px-2021_Honda_City_1.5_GN2_%2820211117%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "gallery": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/2021_Honda_City_1.5_GN2_%2820211117%29.jpg/1280px-2021_Honda_City_1.5_GN2_%2820211117%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Honda City Front Quarter"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/2021_Honda_City_Hatchback_e-HEV_RS.jpg/1280px-2021_Honda_City_Hatchback_e-HEV_RS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Honda City LED Headlamps"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/2021_Honda_City_Hatchback_e-HEV_RS_%28Rear%29.jpg/1280px-2021_Honda_City_Hatchback_e-HEV_RS_%28Rear%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Rear Tail-Light Profile"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/2021_Honda_City_Hatchback_RS_1.5_GN5_%2820211006%29.jpg/1280px-2021_Honda_City_Hatchback_RS_1.5_GN5_%2820211006%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Side Profile"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/2021_Honda_City_Hatchback_RS_1.5_GN5_%2820210922%29.jpg/1280px-2021_Honda_City_Hatchback_RS_1.5_GN5_%2820210922%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Alloy & Trim Detail"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/2020_Suzuki_Swift_facelift_Interior.jpg/1280px-2020_Suzuki_Swift_facelift_Interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Sedan Cabin & Steering"
+      }
+    ],
+    "features": [
+      "Electric Sunroof",
+      "LaneWatch Camera",
+      "6 Airbags",
+      "8-Inch Touchscreen",
+      "Cruise Control",
+      "506L Boot Space"
+    ]
+  },
+  {
+    "id": "car-19",
+    "name": "Renault Triber RXZ AMT",
+    "brand": "Renault",
+    "model": "Triber RXZ AMT",
+    "bodyType": "MPV",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "year": 2023,
+    "priceLakhs": 7.6,
+    "priceDisplay": "₹ 7.60 Lakhs",
+    "kmDriven": 16500,
+    "engine": "999 cc Energy Petrol",
+    "power": "71 bhp @ 6250 rpm",
+    "torque": "96 Nm @ 3500 rpm",
+    "mileage": "18.2 km/l",
+    "seats": 7,
+    "ownership": "1st Owner",
+    "city": "Madurai",
+    "color": "Moonlight Silver",
+    "sellerName": "AutoHub Verified",
+    "sellerPhone": "+91 9080454067",
+    "sellerType": "Certified Dealer",
+    "isUserListing": false,
+    "description": "Affordable 7-seater modular MPV with Easy-R AMT automatic, removable 3rd-row seats, and 4-star Global NCAP adult safety.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Renault_Triber_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "gallery": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Renault_Triber_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "caption": "Renault Triber Front Quarter"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Renault_Triber_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "caption": "Renault Triber Side View"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Renault_Triber_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "caption": "Renault Triber Rear View"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Renault_Triber_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "caption": "Exterior Stance"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Renault_Triber_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "caption": "Rear Three-Quarter"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Renault_Triber_%28front_view%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "caption": "Front Grille & DRLs"
+      }
+    ],
+    "features": [
+      "Modular 7-Seater",
+      "Easy-R AMT Automatic",
+      "4 Airbags",
+      "625L Boot (5-Seat Mode)",
+      "2nd & 3rd Row AC Vents",
+      "Reverse Camera"
+    ]
+  },
+  {
+    "id": "car-20",
+    "name": "Audi Q7 55 TFSI Quattro",
+    "brand": "Audi",
+    "model": "Q7 55 TFSI Quattro",
+    "bodyType": "SUV",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "year": 2022,
+    "priceLakhs": 74.5,
+    "priceDisplay": "₹ 74.50 Lakhs",
+    "kmDriven": 19000,
+    "engine": "2995 cc V6 Turbo Petrol",
+    "power": "335 bhp @ 5000 rpm",
+    "torque": "500 Nm @ 1370 rpm",
+    "mileage": "11.2 km/l",
+    "seats": 7,
+    "ownership": "1st Owner",
+    "city": "Bengaluru",
+    "color": "Navarra Blue",
+    "sellerName": "AutoHub Luxury",
+    "sellerPhone": "+91 9080454067",
+    "sellerType": "Certified Dealer",
+    "isUserListing": false,
+    "description": "Flagship 7-seater Audi Q7 V6 Quattro with adaptive air suspension, Bang & Olufsen 3D sound, and Matrix LED headlamps.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/2025_Audi_Q7_%284M%29_DSC_7473.jpg/1280px-2025_Audi_Q7_%284M%29_DSC_7473.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "gallery": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/2025_Audi_Q7_%284M%29_DSC_7473.jpg/1280px-2025_Audi_Q7_%284M%29_DSC_7473.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Audi Q7 Front Quarter"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/2025_Audi_Q7_%284M%29_DSC_7475.jpg/1280px-2025_Audi_Q7_%284M%29_DSC_7475.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Audi Q7 Rear View"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/2025_Audi_Q7_%284M%29_DSC_7492.jpg/1280px-2025_Audi_Q7_%284M%29_DSC_7492.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Audi Q7 Side Profile"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/2025_Audi_Q7_%284M%29_DSC_8676.jpg/1280px-2025_Audi_Q7_%284M%29_DSC_8676.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Matrix LED & Grille"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Audi_Q7_%284M%29_Washington_DC_Metro_Area%2C_USA.jpg/1280px-Audi_Q7_%284M%29_Washington_DC_Metro_Area%2C_USA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Road Presence"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/BMW_G20_LCI_Sensatec_Perforated_Cognac_%286%29.jpg/1280px-BMW_G20_LCI_Sensatec_Perforated_Cognac_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Luxury Leather Interior"
+      }
+    ],
+    "features": [
+      "Quattro All-Wheel Drive",
+      "Adaptive Air Suspension",
+      "Bang & Olufsen 3D Audio",
+      "Virtual Cockpit Plus",
+      "4-Zone Climate Control",
+      "Panoramic Sunroof"
+    ]
+  },
+  {
+    "id": "car-21",
+    "name": "Mahindra XUV700 AX7L",
+    "brand": "Mahindra",
+    "model": "XUV700 AX7L",
+    "bodyType": "SUV",
+    "fuel": "Diesel",
+    "transmission": "Automatic",
+    "year": 2023,
+    "priceLakhs": 24.8,
+    "priceDisplay": "₹ 24.80 Lakhs",
+    "kmDriven": 17400,
+    "engine": "2198 cc mHawk Turbo Diesel",
+    "power": "182 bhp @ 3500 rpm",
+    "torque": "450 Nm @ 1750 rpm",
+    "mileage": "16.5 km/l",
+    "seats": 7,
+    "ownership": "1st Owner",
+    "city": "Chennai",
+    "color": "Midnight Black",
+    "sellerName": "AutoHub Verified",
+    "sellerPhone": "+91 9080454067",
+    "sellerType": "Certified Dealer",
+    "isUserListing": false,
+    "description": "Top-of-the-line Mahindra XUV700 AX7 Luxury Pack with dual 10.25-inch AdrenoX screens, Level-2 ADAS, Sony 12-speaker 3D audio, and 360° camera.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/2021_Mahindra_XUV700_2.2_AX7_%28India%29_front_view.png/1280px-2021_Mahindra_XUV700_2.2_AX7_%28India%29_front_view.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "gallery": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/2021_Mahindra_XUV700_2.2_AX7_%28India%29_front_view.png/1280px-2021_Mahindra_XUV700_2.2_AX7_%28India%29_front_view.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "XUV700 Front View"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/2021_Mahindra_XUV700_2.2_AX7_%28India%29_rear_view.png/1280px-2021_Mahindra_XUV700_2.2_AX7_%28India%29_rear_view.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "XUV700 Rear View"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/A_black_Mahindra_XUV700_SUV_in_Ashiana_Brahmananda%2C_Jamshedpur%2C_India_%28Ank_Kumar%2C_Infosys_Limited%29_01.jpg/1280px-A_black_Mahindra_XUV700_SUV_in_Ashiana_Brahmananda%2C_Jamshedpur%2C_India_%28Ank_Kumar%2C_Infosys_Limited%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Midnight Black Exterior"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/A_black_Mahindra_XUV700_SUV_in_Ashiana_Brahmananda%2C_Jamshedpur%2C_India_%28Ank_Kumar%2C_Infosys_Limited%29_02.jpg/1280px-A_black_Mahindra_XUV700_SUV_in_Ashiana_Brahmananda%2C_Jamshedpur%2C_India_%28Ank_Kumar%2C_Infosys_Limited%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Side & Alloy Profile"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/A_black_Mahindra_XUV700_SUV_in_Ashiana_Brahmananda%2C_Jamshedpur%2C_India_%28Ank_Kumar%2C_Infosys_Limited%29_03.jpg/1280px-A_black_Mahindra_XUV700_SUV_in_Ashiana_Brahmananda%2C_Jamshedpur%2C_India_%28Ank_Kumar%2C_Infosys_Limited%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Front Grille & C-Shaped DRLs"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/A_black_Mahindra_XUV700_SUV_in_Ashiana_Brahmananda%2C_Jamshedpur%2C_India_%28Ank_Kumar%2C_Infosys_Limited%29_04.jpg/1280px-A_black_Mahindra_XUV700_SUV_in_Ashiana_Brahmananda%2C_Jamshedpur%2C_India_%28Ank_Kumar%2C_Infosys_Limited%29_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Rear Three-Quarter Stance"
+      }
+    ],
+    "features": [
+      "Level-2 ADAS",
+      "Skyroof Panoramic Sunroof",
+      "Sony 3D Surround Sound",
+      "360° Blind View Monitor",
+      "Flush Smart Door Handles",
+      "7 Airbags"
+    ]
+  },
+  {
+    "id": "car-22",
+    "name": "Hyundai Creta SX(O) Diesel",
+    "brand": "Hyundai",
+    "model": "Creta SX(O) Diesel",
+    "bodyType": "SUV",
+    "fuel": "Diesel",
+    "transmission": "Automatic",
+    "year": 2022,
+    "priceLakhs": 16.9,
+    "priceDisplay": "₹ 16.90 Lakhs",
+    "kmDriven": 23500,
+    "engine": "1493 cc CRDi Diesel",
+    "power": "114 bhp @ 4000 rpm",
+    "torque": "250 Nm @ 1500 rpm",
+    "mileage": "19.1 km/l",
+    "seats": 5,
+    "ownership": "1st Owner",
+    "city": "Coimbatore",
+    "color": "Polar White",
+    "sellerName": "Meera R",
+    "sellerPhone": "+91 9894511220",
+    "sellerType": "Verified Owner",
+    "isUserListing": false,
+    "description": "India's favorite mid-size SUV in top SX(O) Diesel Automatic trim with panoramic sunroof, ventilated seats, and Bose 8-speaker audio.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Hyundai_Creta_SU2_1.5_GLS_-_interior_view.jpg/1280px-Hyundai_Creta_SU2_1.5_GLS_-_interior_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "gallery": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Hyundai_Creta_SU2_1.5_GLS_-_interior_view.jpg/1280px-Hyundai_Creta_SU2_1.5_GLS_-_interior_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Creta Cabin & Dashboard"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/2022_Hyundai_Creta_1.5_IVT_orange_and_black_interior_view_in_Brunei.jpg/1280px-2022_Hyundai_Creta_1.5_IVT_orange_and_black_interior_view_in_Brunei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Two-Tone Interior Cockpit"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/2022_Hyundai_Creta_%28SU2%29_1.5AT_grey_interior_view_in_Brunei.jpg/1280px-2022_Hyundai_Creta_%28SU2%29_1.5AT_grey_interior_view_in_Brunei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Automatic Console & Seats"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/2018_HYUNDAI_Creta_facelift_1.6_Brunei_%28Interior%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "caption": "Driver Steering & Cluster"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/2018_HYUNDAI_Creta_facelift_1.6_Brunei_%28Front_seats%29.jpg/1280px-2018_HYUNDAI_Creta_facelift_1.6_Brunei_%28Front_seats%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Front Ventilated Seating"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/2018_HYUNDAI_Creta_facelift_1.6_Brunei_%28Rear_seats%29.jpg/1280px-2018_HYUNDAI_Creta_facelift_1.6_Brunei_%28Rear_seats%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Rear Passenger Legroom"
+      }
+    ],
+    "features": [
+      "Panoramic Sunroof",
+      "Ventilated Front Seats",
+      "Bose 8-Speaker Audio",
+      "6 Airbags",
+      "Electronic Parking Brake",
+      "BlueLink Connected Tech"
+    ]
+  },
+  {
+    "id": "car-23",
+    "name": "Maruti Suzuki Grand Vitara Alpha+",
+    "brand": "Maruti Suzuki",
+    "model": "Grand Vitara Alpha+",
+    "bodyType": "SUV",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "year": 2023,
+    "priceLakhs": 17.4,
+    "priceDisplay": "₹ 17.40 Lakhs",
+    "kmDriven": 13800,
+    "engine": "1490 cc Strong Hybrid e-CVT",
+    "power": "114 bhp Combined",
+    "torque": "141 Nm",
+    "mileage": "27.9 km/l",
+    "seats": 5,
+    "ownership": "1st Owner",
+    "city": "Bengaluru",
+    "color": "Opulent Red",
+    "sellerName": "AutoHub Verified",
+    "sellerPhone": "+91 9080454067",
+    "sellerType": "Certified Dealer",
+    "isUserListing": false,
+    "description": "Strong Hybrid Grand Vitara Alpha+ delivering an unmatched 27.9 km/l with EV-mode city driving, HUD, and 360° camera.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Suzuki_Grand_Vitara_1.5_GL_2023_%2853068765582%29.jpg/1280px-Suzuki_Grand_Vitara_1.5_GL_2023_%2853068765582%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "gallery": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Suzuki_Grand_Vitara_1.5_GL_2023_%2853068765582%29.jpg/1280px-Suzuki_Grand_Vitara_1.5_GL_2023_%2853068765582%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Grand Vitara Exterior Front"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/2023_Suzuki_Grand_Vitara_GL_Smart_Hybrid_interior_%28Indonesia%29.jpg/1280px-2023_Suzuki_Grand_Vitara_GL_Smart_Hybrid_interior_%28Indonesia%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Grand Vitara Interior Cockpit"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/2023_Suzuki_Grand_Vitara_GX_Smart_Hybrid_interior_%28Indonesia%29.jpg/1280px-2023_Suzuki_Grand_Vitara_GX_Smart_Hybrid_interior_%28Indonesia%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "SmartPlay Infotainment & Cabin"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/2003_Suzuki_Grand_Vitara_4WD%2C_front_left%2C_03-24-2023.jpg/1280px-2003_Suzuki_Grand_Vitara_4WD%2C_front_left%2C_03-24-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Heritage 4WD Front View"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/2003_Suzuki_Grand_Vitara_4WD%2C_rear_left%2C_03-24-2023.jpg/1280px-2003_Suzuki_Grand_Vitara_4WD%2C_rear_left%2C_03-24-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Rear Three-Quarter"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/SUZUKI_GRAND_VITARA_%28JT%29_China.jpg/1280px-SUZUKI_GRAND_VITARA_%28JT%29_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Side Stance"
+      }
+    ],
+    "features": [
+      "Strong Hybrid EV Mode",
+      "Heads-Up Display",
+      "Panoramic Sunroof",
+      "360° View Camera",
+      "Ventilated Seats",
+      "Wireless Charging"
+    ]
+  },
+  {
+    "id": "car-24",
+    "name": "Honda Amaze VX CVT",
+    "brand": "Honda",
+    "model": "Amaze VX CVT",
+    "bodyType": "Sedan",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "year": 2022,
+    "priceLakhs": 8.9,
+    "priceDisplay": "₹ 8.90 Lakhs",
+    "kmDriven": 21400,
+    "engine": "1199 cc i-VTEC Petrol",
+    "power": "89 bhp @ 6000 rpm",
+    "torque": "110 Nm @ 4800 rpm",
+    "mileage": "18.3 km/l",
+    "seats": 5,
+    "ownership": "1st Owner",
+    "city": "Trichy",
+    "color": "Radiant Red Metallic",
+    "sellerName": "Senthil K",
+    "sellerPhone": "+91 9443098765",
+    "sellerType": "Verified Owner",
+    "isUserListing": false,
+    "description": "Smooth CVT automatic Honda Amaze VX with paddle shifters, 420L boot space, and low city ownership cost under ₹9 Lakhs.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Honda_Amaze_VX_India.jpg/1280px-Honda_Amaze_VX_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "gallery": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Honda_Amaze_VX_India.jpg/1280px-Honda_Amaze_VX_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Honda Amaze VX India"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Honda_Amaze_front_view.jpg/1280px-Honda_Amaze_front_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Amaze Front Grille"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Honda_Amaze_India_Side_View.jpg/1280px-Honda_Amaze_India_Side_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Amaze Side Profile"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Honda_Amaze_Sedan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "caption": "Sedan Rear Quarter"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Honda_Amaze_%28front%29.png/1280px-Honda_Amaze_%28front%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Front Bumper & Fog Lamps"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Honda_Brio_Amaze%2C_Cape_Town_%28P1060075%29_%28cropped%29.jpg/1280px-Honda_Brio_Amaze%2C_Cape_Town_%28P1060075%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Exterior Stance"
+      }
+    ],
+    "features": [
+      "CVT with Paddle Shifters",
+      "Cruise Control",
+      "7-Inch Digipad",
+      "Auto LED Headlamps",
+      "420L Boot Space",
+      "Rear Parking Camera"
+    ]
+  },
+  {
+    "id": "car-25",
+    "name": "Maruti Suzuki Baleno Alpha AMT",
+    "brand": "Maruti Suzuki",
+    "model": "Baleno Alpha AMT",
+    "bodyType": "Hatchback",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "year": 2023,
+    "priceLakhs": 8.65,
+    "priceDisplay": "₹ 8.65 Lakhs",
+    "kmDriven": 14900,
+    "engine": "1197 cc K12N DualJet Petrol",
+    "power": "89 bhp @ 6000 rpm",
+    "torque": "113 Nm @ 4400 rpm",
+    "mileage": "22.9 km/l",
+    "seats": 5,
+    "ownership": "1st Owner",
+    "city": "Chennai",
+    "color": "Nexa Blue",
+    "sellerName": "AutoHub Verified",
+    "sellerPhone": "+91 9080454067",
+    "sellerType": "Certified Dealer",
+    "isUserListing": false,
+    "description": "Top-spec 2023 Baleno Alpha AGS automatic with 360° camera, Heads-Up Display, 6 airbags, and 9-inch SmartPlay Pro+ screen.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/2022_Maruti_Suzuki_Baleno_Alpha_%28India%29_front_view.jpg/1280px-2022_Maruti_Suzuki_Baleno_Alpha_%28India%29_front_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "gallery": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/2022_Maruti_Suzuki_Baleno_Alpha_%28India%29_front_view.jpg/1280px-2022_Maruti_Suzuki_Baleno_Alpha_%28India%29_front_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Baleno Alpha Front View"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/2022_Maruti_Suzuki_Baleno_Alpha_%28India%29_rear_view.jpg/1280px-2022_Maruti_Suzuki_Baleno_Alpha_%28India%29_rear_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Baleno Alpha Rear View"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/2022_Maruti_Suzuki_Baleno_Alpha_%28India%29_interior.jpg/1280px-2022_Maruti_Suzuki_Baleno_Alpha_%28India%29_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Baleno Alpha Interior & HUD"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/2022_Suzuki_Baleno%2C_South_Surabaya.jpg/1280px-2022_Suzuki_Baleno%2C_South_Surabaya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Exterior Side Quarter"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/2022_Suzuki_Baleno%2C_South_Surabaya_%28cropped%29.jpg/1280px-2022_Suzuki_Baleno%2C_South_Surabaya_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Precision-Cut Alloys"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Moscow%2C_Suzuki_Baleno_%282022%29_Jan_2026_01.jpg/1280px-Moscow%2C_Suzuki_Baleno_%282022%29_Jan_2026_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "NEXA Crafted Grille"
+      }
+    ],
+    "features": [
+      "360° View Camera",
+      "Heads-Up Display",
+      "6 Airbags",
+      "9-Inch SmartPlay Pro+",
+      "Cruise Control",
+      "UV-Cut Glass"
+    ]
+  },
+  {
+    "id": "car-26",
+    "name": "Kia Carnival Limousine Plus",
+    "brand": "Kia",
+    "model": "Carnival Limousine Plus",
+    "bodyType": "MPV",
+    "fuel": "Diesel",
+    "transmission": "Automatic",
+    "year": 2022,
+    "priceLakhs": 32.5,
+    "priceDisplay": "₹ 32.50 Lakhs",
+    "kmDriven": 28000,
+    "engine": "2199 cc CRDi Diesel",
+    "power": "197 bhp @ 3800 rpm",
+    "torque": "440 Nm @ 1750 rpm",
+    "mileage": "13.9 km/l",
+    "seats": 7,
+    "ownership": "1st Owner",
+    "city": "Bengaluru",
+    "color": "Glacier White Pearl",
+    "sellerName": "AutoHub Luxury",
+    "sellerPhone": "+91 9080454067",
+    "sellerType": "Certified Dealer",
+    "isUserListing": false,
+    "description": "Executive 7-seater Kia Carnival Limousine with VIP lounge seats, dual-panel sunroof, power sliding doors, and Harman Kardon audio.",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Kia_Carnival_Prestige_KA4_PE_Taupe_%286%29.jpg/1280px-Kia_Carnival_Prestige_KA4_PE_Taupe_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "gallery": [
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Kia_Carnival_Prestige_KA4_PE_Taupe_%286%29.jpg/1280px-Kia_Carnival_Prestige_KA4_PE_Taupe_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Carnival Lounge Interior"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Kia_Carnival_Prestige_KA4_PE_Taupe_%289%29.jpg/1280px-Kia_Carnival_Prestige_KA4_PE_Taupe_%289%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Executive Captain Seating"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Kia_Carnival_Prestige_KA4_PE_Taupe_%2813%29.jpg/1280px-Kia_Carnival_Prestige_KA4_PE_Taupe_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Cockpit & Dual Displays"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Kia_Carnival_Prestige_KA4_PE_Taupe_%2815%29.jpg/1280px-Kia_Carnival_Prestige_KA4_PE_Taupe_%2815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Center Console & Drive Modes"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Kia_Carnival_Prestige_KA4_PE_Taupe_%2818%29.jpg/1280px-Kia_Carnival_Prestige_KA4_PE_Taupe_%2818%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "3rd-Row & Cabin Space"
+      },
+      {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Kia_Carens_2024_Model.jpg/1280px-Kia_Carens_2024_Model.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "caption": "Kia MPV Exterior Styling"
+      }
+    ],
+    "features": [
+      "VIP Lounge Seats",
+      "Power Sliding Doors",
+      "Dual Sunroof",
+      "Harman Kardon Audio",
+      "3-Zone Climate Control",
+      "8-Speed Automatic"
+    ]
+  }
+]
